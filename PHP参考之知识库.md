@@ -1,3 +1,9 @@
-[PHP知识结构图](https://github.com/xiupijiang/PHP/blob/master/PHP%E7%9F%A5%E8%AF%86%E7%BB%93%E6%9E%84%E5%9B%BE.jpg)
+[结构图](http://lib.csdn.net/mobile/base/36/structure)
+
+[知识结构](http://lib.csdn.net/mobile/base/36)
+
+[收录列表](http://lib.csdn.net/mobile/base/36/content)
 
 [知识库](http://lib.csdn.net/base/36)
+
+[PHP结构](http://lib.csdn.net/base/36/structure)
